@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><title>Konuş Çevir</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><small>YEREL ALTYAZI · 0.1</small><h1>Konuş Çevir</h1><p>İngilizce konuşma → Türkçe altyazı</p></header>
+<main>
+<p>Video oynarken yalnızca seçili X veya Instagram sekmesinin sesi işlenir. Aynı sekmedeki eşzamanlı sesler de duyulabilir. Mikrofon kullanılmaz ve ses bilgisayarın dışına gönderilmez.</p>
+<form id="setup">
+<label for="token">Yerel sunucu anahtarı</label>
+<input id="token" type="password" minlength="16" maxlength="192" required autocomplete="off" spellcheck="false">
+<div class="actions"><button id="start" type="submit">Bu sekmede başlat</button><button id="stop" type="button" disabled>Durdur</button></div>
+</form>
+<p id="status" role="status" aria-live="polite"></p>
+</main>
+<script src="popup.js" type="module"></script>
+</body></html>
