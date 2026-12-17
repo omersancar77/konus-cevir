@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Konuş Çevir",
+  "version": "0.1.0",
+  "description": "X ve Instagram videolarındaki İngilizce konuşmaya yerel Türkçe altyazı.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabCapture", "offscreen", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "action": {"default_popup": "popup.html", "default_title": "Konuş Çevir"},
+  "background": {"service_worker": "background.js", "type": "module"},
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src http://127.0.0.1:8766;"
+  }
+}
